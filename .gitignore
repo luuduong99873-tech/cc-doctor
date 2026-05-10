@@ -1,0 +1,33 @@
+# Windows 系统垃圾文件
+Thumbs.db
+Thumbs.db:encryptable
+desktop.ini
+ehthumbs.db
+$RECYCLE.BIN/
+
+# Windows 快捷方式
+*.lnk
+
+# 临时文件
+*.tmp
+*.temp
+*.log
+
+# 系统文件
+[Dd]esktop.ini
+*~
+
+# 编辑器 / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node 依赖（如果有）
+node_modules/
+
+# 压缩包
+*.zip
+*.7z
+*.rar
